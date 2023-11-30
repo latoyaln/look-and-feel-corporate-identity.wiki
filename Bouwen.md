@@ -98,22 +98,16 @@ In mijn nav zit een Unordered List ingezet met List items die linken naar sectio
 
 ![Schermafbeelding 2023-11-30 om 11 49 27 PM](https://github.com/latoyaln/look-and-feel-corporate-identity/assets/76912011/85b50569-3da1-4d57-812c-ba97a9b51d37)
 
-### Sidebar
+### Intro
 
-De Sidebar is gemaakt door een aparte section te maken. Hier maak ik de sidebar 
-met labels:
+Mijn oude versie van mijn site begon eigenlijk gelijk met de initiatieven. Voor deze sprint wilde ik met look and feel een soort landing section maken wat een goede indruk geeft over wat er op de site te vinden is. 
 
-` <label><input type="checkbox" class="filter" value="betaald"> betaald</label>`
+Dit heb ik gedaan met een img en h1 naast elkaar
 
-Ook zorg ik ervoor dat de sidebar links wordt weergeven:
+#### Resultaat Intro
 
-`.sidebar{
-    float: left;
-}`
+![Schermafbeelding 2023-11-30 om 11 52 30 PM](https://github.com/latoyaln/look-and-feel-corporate-identity/assets/76912011/7ed00158-df6d-4f47-b35d-fbd8678a3bb9)
 
-#### Resultaat Side bar
-
-![sidebarresult](https://github.com/latoyaln/the-client-website/assets/76912011/70367447-2a23-464e-a873-884e3f836af5)
 
 ### Card Section
 
