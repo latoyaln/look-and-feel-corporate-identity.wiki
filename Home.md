@@ -2,8 +2,8 @@ Welkom bij de Wiki van Look and Feel website.
 
 ## Navigeer: 
 
-*  [Analyseren 🧐](https://github.com/latoyaln/the-client-website/wiki/Analyseren-🧐)
-*  [Bouwen 🔧](https://github.com/latoyaln/the-client-website/wiki/Bouwen-🔧)
+*  [Analyseren 🧐](https://github.com/latoyaln/look-and-feel-corporate-identity/wiki/Analyseren)
+*  [Bouwen 🔧](https://github.com/latoyaln/look-and-feel-corporate-identity/wiki/Bouwen)
 *  [Integreren 📤](https://github.com/latoyaln/the-client-website/wiki/Integreren-📤)
 *  [Ontwerpen ✏️](https://github.com/latoyaln/the-client-website/wiki/Ontwerpen-✏️)
 *  [Testen 🔬](https://github.com/latoyaln/the-client-website/wiki/Testen-🔬)
