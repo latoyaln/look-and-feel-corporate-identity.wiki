@@ -1,0 +1,19 @@
+Welkom bij de Wiki van the client website.
+
+## Navigeer: 
+
+*  [Analyseren 🧐](https://github.com/latoyaln/the-client-website/wiki/Analyseren-🧐)
+*  [Bouwen 🔧](https://github.com/latoyaln/the-client-website/wiki/Bouwen-🔧)
+*  [Integreren 📤](https://github.com/latoyaln/the-client-website/wiki/Integreren-📤)
+*  [Ontwerpen ✏️](https://github.com/latoyaln/the-client-website/wiki/Ontwerpen-✏️)
+*  [Testen 🔬](https://github.com/latoyaln/the-client-website/wiki/Testen-🔬)
+
+
+### De opdracht:
+
+Ontwerp en maak voor een opdrachtgever een component of website op basis van een bestaande huisstijl
+
+
+### Over de hallen:
+
+De Hallen is een cultureel centrum gevestigd in de voormalige tramremise uit jaar 1905 in de Kinkerbuurt in Amsterdam Oud-West. In 2013 was de stichting TROM begonnen met renovatie en ontwikkeling van De Hallen. In 2014 opende De Hallen zijn deuren en werd het de hotspot van mode, media, kunst, cultuur, ambachten en kleinschalige werkgelegenheid met een bibliotheek, theater, bioscoop en horeca. 
