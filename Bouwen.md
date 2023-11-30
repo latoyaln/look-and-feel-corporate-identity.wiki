@@ -180,8 +180,76 @@ Voor de initiatieven zelf heb ik cards gemaakt.
                 </article>
 ```
 
-In de cards is er minimaal 1 afbeelding, een stukje informatie en een button met link naar de site van het initiatief. 
+In de cards is er minimaal 1 afbeelding, een stukje informatie en een button met link naar de site van het initiatief. Ik heb er voor gezorgd dat de cards niet te veel verschillende soorten letter groottes hebben.
 
 #### Resultaat Initiatieven section
 ![Schermafbeelding 2023-11-30 om 11 58 19 PM](https://github.com/latoyaln/look-and-feel-corporate-identity/assets/76912011/a9eb785c-fd96-4d3a-ad73-c486a6d9dbb1)
+
+### Contact
+
+Als mensen een initiatief willen versturen kunnen zij gebruik maken van de contact form.
+
+Ik heb deze volledig in huisstijl gemaakt
+
+```
+ <section class="contact" id="contact">
+            <h1>Contact</h1>
+            <p>Heb jij ook een leuk initiatief? Of heb jij gewoon een <br> vraag. Vul dit contact formulier in en wij nemen snel <br> contact op. </p>
+            <form>
+                <label for="fname">Voornaam:</label>
+                <input type="text" id="fname" name="fname" required>
+        
+                <label for="lname">Achternaam:</label>
+                <input type="text" id="lname" name="lname" required>
+        
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+        
+                <label for="message">Bericht/ Vraag of Initiatief:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+        
+                <button type="submit">Verstuur</button>
+            </form>
+        </section>
+```
+```
+.contact {
+    margin: var(--primary-margin);
+
+    & form {
+        max-width: 60ch;
+        margin: 0 auto;
+    }
+
+    & label {
+        display: block;
+        margin-bottom: var(--paragraphs-space);
+    }
+
+    & input, textarea{
+        width: 100%;
+        padding: var(--info-padding);
+        margin-bottom: var(--paragraphs-space);
+        border: 1px solid var(--primary-text-color);
+        border-radius: var(--border-radius);
+    }
+    & button{
+        background-color: var(--primary-text-color);
+        color: var(--background);
+        border: none;
+        padding: var(--info-padding);
+        border-radius: var(--border-radius);
+        cursor: pointer;
+    }
+}
+
+```
+
+Ook hier is te zien hoe ik gebruik maak van CSS nesting.
+
+
+#### Resultaat Contact
+
+![Schermafbeelding 2023-12-01 om 12 03 59 AM](https://github.com/latoyaln/look-and-feel-corporate-identity/assets/76912011/8a7b53b2-3e3d-4104-9e18-a6830d8a66aa)
+
 
