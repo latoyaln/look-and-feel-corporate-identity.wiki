@@ -111,33 +111,77 @@ Dit heb ik gedaan met een img en h1 naast elkaar
 
 ### Card Section
 
-Ik heb ervoor gezorgd dat de initiatieven in een overzicht komen door cards te gebruiken.
+Na mijn intro volgt de Card section. Ik heb ervoor gekozen om een filter systeem te maken boven de initiatieven. Dit omdat het een strakker design geeft en je gemakkelijk door de initiatieven kan filteren.
 
-`<section class="initiatieven-cards"> </section`
-
-Deze heb ik in een section en div geplaatst
-
-` <div class="cultuur card"> </div>`
+Ik heb de filters als volgt gemaakt:
 
 
-Ik zorg ervoor dat de kaarten naast elkaar komen en wrap gebruiken wanneer dit nodig is
+```      
+  <ul class="filter">
+                <h2>Filter op:</h2>
+                <li>gratis</li>
+                <li>betaald</li>
+                <li>sport</li>
+                <li>eten</li>
+                <li>cultuur</li>
+                <li>muziek</li>
+                <li>kinderen</li>
+                <li>les</li>
+            </ul>
+```
 
-`.initiatieven-cards{
-  display: flex;
-  flex-wrap: wrap; 
-}`
+Zoals te zien is heb ik nu nog gebruik gemaakt van een ul en li. Ik wil in het vervolg bekijken hoe ik deze filter systeem kan laten werken.
 
-Ik zorg ervoor dat er evenveel ruimte komt tussen de kaarten
+De CSS ziet er als volgt uit
 
-`.initiatieven-cards{
-  justify-content: space-evenly; 
-}`
+```
+    .filter{
+        font-family: var(--font-secondary);
+        max-width: var(--full-width);
+        height: 8vh;
+        text-align: center;
+        padding: var(--nav-padding-primary);
+        margin-top: var(--primary-margin);
+        margin-bottom: var(--primary-margin);
 
-Ook heb ik de cards een schaduw gegeven zodat ze onderscheiden van de achtergrond
+        & li{
+            background-color: var(--accent-color);
+            padding:10px;
+            margin: 10px;
+            border-radius: var( --border-radius);
+            color: var(--primary-text-dark);
+            text-decoration: none;
+            display: inline-block;
+        }
+        & li:hover{
+            cursor: pointer;
+        }
+    }
+```
 
-`  -webkit-box-shadow: 4px 7px 16px 1px #388087; 
-  box-shadow: 4px 7px 16px 1px #388087;`
+Voor de initiatieven zelf heb ik cards gemaakt. 
 
-#### Resultaat Cards section
+```
+<article class="card">
+                    
+                    <img src="https://dehallen-amsterdam.nl/wp-content/uploads/2021/04/4-mei-herdenking-Adam-Oud-West.jpg"  alt="de hallen 4 mei herdenking" target="_blank">
+                   
+                    <section class="card-content">
 
-![Cardsresults](https://github.com/latoyaln/the-client-website/assets/76912011/959f9c39-3323-48e1-b9ea-26ebb49eb80e)
+                    <h2>4 Comité oud-west</h2>
+
+                    <p class="info-initiatief"> <i class="fa-solid fa-location-dot"  alt="icoon locatie"></i> de hallen</p>
+                    <p class="info-initiatief"><i class="fa-solid fa-calendar-days"  alt="icoon datum" ></i> 04 mei</p>
+                    
+                    <p>Organiseert elk jaar 4-mei herdenking
+                        in Amsterdam oud-west in de passage van De Hallen</p>
+                    </section>
+                    <button> <a href="https://dehallen-amsterdam.nl/4-mei/" target="_blank">Meer Informatie</a></button>
+                </article>
+```
+
+In de cards is er minimaal 1 afbeelding, een stukje informatie en een button met link naar de site van het initiatief. 
+
+#### Resultaat Initiatieven section
+![Schermafbeelding 2023-11-30 om 11 58 19 PM](https://github.com/latoyaln/look-and-feel-corporate-identity/assets/76912011/a9eb785c-fd96-4d3a-ad73-c486a6d9dbb1)
+
