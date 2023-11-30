@@ -84,12 +84,19 @@ De navbar heb ik gemaakt door gebruik te maken van een nav element
 Voor de nav heb ik het volgende gezet in de root:
 
  ```
+  /*nav spacing*/
+    --nav-padding-primary: 1rem;
+    --nav-padding-secondary: 4rem;
+ ```
 
-Hier heb ik vervolgens een Unordered List ingezet met List items die linken naar externe sites of andere sections.
+Ik gebruik hier een padding voor elementen in mijn nav
+
+
+In mijn nav zit een Unordered List ingezet met List items die linken naar sections. Dit omdat ik voor nu mijn pagina wil houden als een one pager
 
 #### Resultaat Navbar
 
-![navbar result](https://github.com/latoyaln/the-client-website/assets/76912011/31f5dd39-3515-49c8-8118-7c75b1b8469a)
+![Schermafbeelding 2023-11-30 om 11 49 27 PM](https://github.com/latoyaln/look-and-feel-corporate-identity/assets/76912011/85b50569-3da1-4d57-812c-ba97a9b51d37)
 
 ### Sidebar
 
