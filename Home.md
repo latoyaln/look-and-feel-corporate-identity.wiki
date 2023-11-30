@@ -1,4 +1,4 @@
-Welkom bij de Wiki van the client website.
+Welkom bij de Wiki van Look and Feel website.
 
 ## Navigeer: 
 
